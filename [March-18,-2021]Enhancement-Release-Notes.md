@@ -16,11 +16,21 @@ Release Notes
 
 
 
-- [ ] Automation Test Run:
+Automation Test Run:
 
 |_Regression_|_Type_|_Pass/Total_|_Report_|_Comment_|
 |---------|--------|--------------|------------|--------|
-|Component|API/UI| `Passed/Total`|[Test Report]()||
+|Malibu Base|UI| `8/8`|NA|NA|
+|Malibu Advanced|UI| `21/21`|NA|NA|
+|Visual Tests|UI| `7/7`|NA|NA|
+|SEO|UI| `11/11`|NA|NA|
+|Amplib|UI| `16/16`|NA|NA|
 
+
+Testing Note : Below versions deployed to staging for running above tests
+@quintype/components: v2.27.1
+@quintype/framework: v4.12.5
+@quintype/seo: v1.38.29
+@quintype/build: v3.11.0
 
 
