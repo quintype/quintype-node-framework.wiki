@@ -27,10 +27,14 @@ Automation Test Run:
 |Amplib|UI| `16/16`|NA|NA|
 
 
-Testing Note : Below versions deployed to staging for running above tests
+Testing Note: Below versions deployed to staging for running the above tests:
+
 @quintype/components: v2.27.1
+
 @quintype/framework: v4.12.5
+
 @quintype/seo: v1.38.29
+
 @quintype/build: v3.11.0
 
 
