@@ -21,7 +21,7 @@ Automation Test Run:
 |---------|--------|--------------|------------|--------|
 |SEO tests|UI| `11/11`|NA||
 |Malibu Base Functional Tests|UI| `11/11`|NA||
-|Malibu Advanced Functional Tests|UI| `/`|NA||
+|Malibu Advanced Functional Tests|UI| `17/21`|NA||
 |Visual Tests|UI| `12/12`|NA||
 |Amplib tests|UI| `16/16`|NA||
 
