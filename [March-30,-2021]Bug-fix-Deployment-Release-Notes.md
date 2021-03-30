@@ -25,3 +25,6 @@ Automation Test Run:
 |Visual Tests|UI| `12/12`|NA||
 |Amplib tests|UI| `16/16`|NA||
 
+Failed Tests that are yet to be fixed: provide a list:
+Breaking news component- tests are flaky
+
