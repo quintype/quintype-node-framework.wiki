@@ -12,7 +12,7 @@ Release Notes
 ### @quintype/framework enhancement Release
 |_Github_id_|_Feature/Defect_|_Description_|_Toggle ON/OFF/NA_|_Automation_|QA Sign-off|DoD|Config Required|
 |---------|--------|--------------|---------|----------|----------|----------|----------|
-|[#336](https://github.com/quintype/ace-planning/issues/336|Uses a helper function provided by @quintype/amp to know if a story contains unsupported AMP story elements, instead of using the value provided by the API.|NA|Yes|Yes|Yes|No|
+|[#336](https://github.com/quintype/ace-planning/issues/336)|Uses a helper function provided by @quintype/amp to know if a story contains unsupported AMP story elements, instead of using the value provided by the API.|NA|Yes|Yes|Yes|No|
 
 
 
