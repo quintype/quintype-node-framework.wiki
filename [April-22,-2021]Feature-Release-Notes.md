@@ -12,7 +12,7 @@ Release Notes
 ### @quintype/framework enhancement Release
 |_Github_id_|_Feature/Defect_|_Description_|_Toggle ON/OFF/NA_|_Automation_|QA Sign-off|DoD|Config Required|
 |---------|--------|--------------|---------|----------|----------|----------|----------|
-|[#379](https://github.com/quintype/ace-planning/issues/379)|Support for setting the default collection items limit|NA|NA|NA|Yes|Yes|No|
+|[#379](https://github.com/quintype/ace-planning/issues/379)|Update @quintype/backend version to support default limit for nested collection items|NA|NA|NA|Yes|Yes|No|
 
 
 
