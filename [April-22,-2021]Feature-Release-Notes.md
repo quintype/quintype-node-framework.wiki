@@ -12,7 +12,7 @@ Release Notes
 ### @quintype/framework enhancement Release
 |_Github_id_|_Feature/Defect_|_Description_|_Toggle ON/OFF/NA_|_Automation_|QA Sign-off|DoD|Config Required|
 |---------|--------|--------------|---------|----------|----------|----------|----------|
-|[#379](https://github.com/quintype/ace-planning/issues/379)|Set default collection items limit.|NA|NA|NA|Yes|Yes|Yes. Need to update in Black Knight config- mentioned below|
+|[#379](https://github.com/quintype/ace-planning/issues/379)|Support for setting the default collection items limit|NA|NA|NA|Yes|Yes|Yes. Need to update in Black Knight config- mentioned below|
 
 
 
