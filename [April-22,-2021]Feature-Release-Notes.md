@@ -12,7 +12,7 @@ Release Notes
 ### @quintype/framework enhancement Release
 |_Github_id_|_Feature/Defect_|_Description_|_Toggle ON/OFF/NA_|_Automation_|QA Sign-off|DoD|Config Required|
 |---------|--------|--------------|---------|----------|----------|----------|----------|
-|[#379](https://github.com/quintype/ace-planning/issues/379)|Support for setting the default collection items limit|NA|NA|NA|Yes|Yes|Yes. Need to update in Black Knight config- mentioned below|
+|[#379](https://github.com/quintype/ace-planning/issues/379)|Support for setting the default collection items limit|NA|NA|NA|Yes|Yes|No|
 
 
 
@@ -28,26 +28,5 @@ Automation Test Run:
 Failed Tests that are yet to be fixed: provide a list:
 Amplib Infinite scroll: Tests are flaky
 
-## **Configuration:**
-Set the following parameters in /app/config/publisher.yml. 
-
-
-  
-
-`options:`. 
-
-    `depth: 2`. 
-
-    `storyLimits:`. 
-
-      `FourColGrid: 8`. 
-
-      `defaultTemplate: 8`. 
-
-      `ArrowThreeColGrid: 4`. 
-
-      `ArrowFullScreenSlider: 3`. 
-
-    `defaultNestedLimit: 8`. 
 
 
