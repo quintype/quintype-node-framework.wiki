@@ -28,7 +28,7 @@ Automation Test Run:
 Failed Tests that are yet to be fixed: provide a list:
 Amplib Infinite scroll: Tests are flaky
 
-Configuration:
+## **Configuration:**
 Set the following parameters in /app/config/publisher.yml. 
 
 
