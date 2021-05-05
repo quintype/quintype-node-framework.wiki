@@ -11,7 +11,7 @@ Release Notes
 ### @quintype/framework feature Release
 |_Github_id_|_Feature/Defect_|_Description_|_Toggle ON/OFF/NA_|_Automation_|QA Sign-off|DoD|Config Required|
 |---------|--------|--------------|---------|----------|----------|----------|----------|
-|[#18](https://github.com/quintype/ace-planning/issues/18)|Feature|Update @quintype/backend version to support nested collection items limit|NA|NA|YES|Yes|Yes|NO|
+|[#18](https://github.com/quintype/ace-planning/issues/18)|Feature|Update @quintype/backend version to support nested collection items limit|NA|NA|YES|Yes|NO|
 
 
 
