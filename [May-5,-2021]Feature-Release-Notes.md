@@ -8,7 +8,7 @@ Release Notes
 
 
 
-### @quintype/framework enhancement Release
+### @quintype/framework feature Release
 |_Github_id_|_Feature/Defect_|_Description_|_Toggle ON/OFF/NA_|_Automation_|QA Sign-off|DoD|Config Required|
 |---------|--------|--------------|---------|----------|----------|----------|----------|
 |[#18](https://github.com/quintype/ace-planning/issues/18)|NA|YES|NA|Yes|Yes|YES||NO|
