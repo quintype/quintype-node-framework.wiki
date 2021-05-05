@@ -1,6 +1,6 @@
 Release Notes
 =============
-@quintype/framework Enhancement Release
+@quintype/framework feature Release notes
 
 | Sno |Date| Library |version|
 |-----|----|----------------|---------|
