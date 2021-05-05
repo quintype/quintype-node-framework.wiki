@@ -4,7 +4,7 @@ Release Notes
 
 | Sno |Date| Library |version|
 |-----|----|----------------|---------|
-| 1 | 05-05-2021 | @quintype/framework  | v2.28.0|
+| 1 | 05-05-2021 | @quintype/framework  | v4.13.8|
 
 
 
