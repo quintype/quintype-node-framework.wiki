@@ -1,0 +1,31 @@
+Release Notes
+=============
+### Deployed Components
+@quintype/framework bugfix Release
+
+| Sno |Date| Library |version|
+|-----|----|----------------|---------|
+| 1 | 03-06-2021 | @quintype/framework  | v4.16.1|
+
+
+
+### @quintype/framework enhancement Release
+|_Github_id_|_Feature/Defect_|_Description_|_Toggle ON/OFF/NA_|_Automation_|QA Sign-off|DoD|Config Required|
+|---------|--------|--------------|---------|----------|----------|----------|----------|
+|[#424](https://github.com/quintype/ace-planning/issues/424)|GA isn't firing on the 1st story when the infinite scroll is enabled|NA|NA|NA|Yes|No|No|
+
+
+
+Automation Test Run:
+|_Regression_|_Type_|_Pass/Total_|_Report_|_Comment_|
+|---------|--------|--------------|------------|--------|
+|SEO tests|UI| `11/11`|NA||
+|Malibu Base Functional Tests|UI| `16/16`|NA||
+|Malibu Advanced Functional Tests|UI| `19/19`|NA||
+|Visual Tests|UI| `12/12`|NA||
+|Amplib tests|UI| `20/20`|NA||
+
+
+
+
+
