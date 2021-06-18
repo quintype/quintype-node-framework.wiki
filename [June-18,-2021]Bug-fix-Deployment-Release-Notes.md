@@ -23,7 +23,7 @@ Automation Test Run:
 |Malibu Base Functional Tests|UI| `16/16`|NA||
 |Malibu Advanced Functional Tests|UI| `19/20`|NA||
 |Visual Tests|UI| `12/12`|NA||
-|Amplib tests|UI| `12/20`|NA||
+|Amplib tests|UI| `20/20`|NA||
 
 Failed Tests that are yet to be fixed: provide a list:
 
