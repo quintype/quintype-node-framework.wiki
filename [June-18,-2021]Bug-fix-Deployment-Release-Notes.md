@@ -1,7 +1,7 @@
 Release Notes
 =============
 ### Deployed Components
-@quintype/framework Enhancement Release
+@quintype/framework bugfix Release
 
 | Sno |Date| Library |version|
 |-----|----|----------------|---------|
