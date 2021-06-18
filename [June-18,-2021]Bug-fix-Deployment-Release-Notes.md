@@ -12,7 +12,7 @@ Release Notes
 ### @quintype/framework enhancement Release
 |_Github_id_|_Feature/Defect_|_Description_|_Toggle ON/OFF/NA_|_Automation_|QA Sign-off|DoD|Config Required|
 |---------|--------|--------------|---------|----------|----------|----------|----------|
-|[#451](https://github.com/quintype/ace-planning/issues/451)|Fix for adding title and other basic SEO meta tags on the app shell so that they'll be visible on the second load and when it's loaded via service worker|NA|NA|NA|Yes|NA|No|
+|[#451](https://github.com/quintype/ace-planning/issues/451)|Fix for adding title and other basic SEO meta tags on the app shell so that they'll be visible on the second load and when it's loaded via service worker|NA|NA|NA|Yes|Yes|No|
 
 
 
